@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: license-sahulat-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGINS
+        value: https://licencesahulat.netlify.app
+      - key: LICENSE_KB_PATH
+        value: data/license_kb_v2.csv

@@ -1,0 +1,10 @@
+// Copy this value into the existing frontend's config.js after deployment.
+// Use the backend's HTTPS base URL, with no trailing slash.
+window.APP_CONFIG = {
+  API_URL: "https://YOUR-BACKEND-HOST",
+  CHAT_PATH: "/chat",
+  MESSAGE_FIELD: "query",
+  RESPONSE_FIELD: "answer",
+  SEND_LANGUAGE: false,
+  TIMEOUT_MS: 45000
+};
